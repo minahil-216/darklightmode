@@ -1,0 +1,94 @@
+body {
+    transition: background-color 0.3s, color 0.3s;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+    background-image: url('dark.jpg'); /* Replace with your dark mode image */
+    background-size: cover;
+    background-position: center;
+}
+
+.light-mode {
+    background-color: #ffffff;
+    color: #000000;
+    background-image: url('light.jpg'); /* Replace with your light mode image */
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 10px;
+    background-color: rgba(0,0,0,0.3); /* semi-transparent overlay */
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 24px; /* bigger to show icon clearly */
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: inherit;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+body {
+    transition: background-color 0.3s, color 0.3s;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+    background-image: url('dark.jpg'); /* Replace with your dark mode image */
+    background-size: cover;
+    background-position: center;
+}
+
+.light-mode {
+    background-color: #ffffff;
+    color: #000000;
+    background-image: url('light.jpg'); /* Replace with your light mode image */
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 600px;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.112); /* semi-transparent overlay */
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 24px; /* bigger to show icon clearly */
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: inherit;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
